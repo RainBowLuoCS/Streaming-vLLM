@@ -5,7 +5,7 @@ An unofficial, simplified implementation of the streaming inference engine descr
 ## Key Features
 
 - 🚀 **Streaming Sessions** - Start a session once, then send new observations as they arrive. Read each reply token by token without resending the full conversation.
-- 👁️ **Multimodal Input** - Send screenshots and text to Qwen3-VL in the same session. Track changes across game frames or generate live video commentary.
+- 👁️ **Multimodal Input** - Send screenshots and text to Qwen3-VL/Qwen3.5/Dense/MOE in the same session. Track changes across game frames or generate live video commentary.
 - ⚡ **KV Cache Reuse** - As older turns leave the context window, the scheduler reuses blocks from recent turns. Delta RoPE updates key positions in place.
 - 📖 **CPU Walkthrough** - Trace six turns of cache updates without a GPU or model weights.
 
@@ -23,7 +23,7 @@ On a Linux host with NVIDIA Container Toolkit, start the [Docker image](https://
 
 ```bash
 docker run --rm -it --gpus all --shm-size=8g \
-  -v "$PWD:/repo" -w /repo verlai/verl:vllm012.latest bash
+  -v "$PWD:/repo" -w /repo verlai/verl:vllm020.latest bash
 ```
 
 ## Quick Start
